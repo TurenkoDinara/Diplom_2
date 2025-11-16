@@ -35,7 +35,4 @@ htmlcov/
 .DS_Store
 Thumbs.db
 
-# Allure and env
-allure-results/
-allure-report/
-.env
+
