@@ -1,0 +1,9 @@
+=== ДЕБАГ ТОКЕН ===
+Токен: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGI1ZmZmOTg0MjcwMDAxYmRmMjg3NiIsImlhdCI6MTc2MjM1MzE1MSwiZXhwIjoxNzYyMzU0MzUxfQ.daEZDCdRVWdD2u7F2LuLNzqSOdMJOB1apG2Ms2-sTs0'
+Длина токена: 178
+Тип токена: <class 'str'>
+Начинается с 'Bearer': True
+=== КОНЕЦ ДЕБАГ ===
+Токен после очистки: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGI1ZmZmOTg0MjcwMDAxYmRmMjg3NiIsImlhdCI6MTc2MjM1MzE1MSwiZXhwIjoxNzYyMzU0MzUxfQ.daEZDCdRVWdD2u7F2LuLNzqSOdMJOB1apG2Ms2-sTs0'
+Статус создания заказа: 200
+Ответ сервера: {"success":true,"name":"Флюоресцентный бессмертный бургер","order":{"ingredients":[{"_id":"61c0c5a71d1f82001bdaaa6d","name":"Флюоресцентная булка R2-D3","type":"bun","proteins":44,"fat":26,"carbohydrates":85,"calories":643,"price":988,"image":"https://code.s3.yandex.net/react/code/bun-01.png","image_mobile":"https://code.s3.yandex.net/react/code/bun-01-mobile.png","image_large":"https://code.s3.yandex.net/react/code/bun-01-large.png","__v":0},{"_id":"61c0c5a71d1f82001bdaaa6f","name":"Мясо бессмертных моллюсков Protostomia","type":"main","proteins":433,"fat":244,"carbohydrates":33,"calories":420,"price":1337,"image":"https://code.s3.yandex.net/react/code/meat-02.png","image_mobile":"https://code.s3.yandex.net/react/code/meat-02-mobile.png","image_large":"https://code.s3.yandex.net/react/code/meat-02-large.png","__v":0}],"_id":"690b6000984270001bdf2878","owner":{"name":"Митофан","email":"rpetrova@example.net","createdAt":"2025-11-05T14:32:31.734Z","updatedAt":"2025-11-05T14:32:31.734Z"},"status":"done","name":"Флюоресцентный бессмертный бургер","createdAt":"2025-11-05T14:32:32.881Z","updatedAt":"2025-11-05T14:32:34.722Z","number":314411,"price":2325}}
